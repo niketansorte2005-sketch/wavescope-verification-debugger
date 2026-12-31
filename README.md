@@ -6,7 +6,7 @@ WaveScope is a regression triage workbench for digital verification engineers. C
 
 ![Generated regression overview from six synthetic cases, with five intentional failures and one passing baseline](docs/demo/regression/overview.svg)
 
-**Regression demo:** one corrected baseline passes; five deliberately faulted cases fail (two delayed ready signals, an early IRQ glitch, an unknown response bit and a logic bit error). The workbench ranks recurring divergent signals, records bit-level mismatch durations and links each case to its waveform. [Regression JSON](docs/demo/regression/regression.json) · [Dashboard source](docs/demo/regression/index.html)
+**Regression demo:** one corrected baseline passes; five deliberately faulted cases fail (two delayed ready signals, an early IRQ glitch, an unknown response bit and a logic bit error). The workbench ranks recurring divergent signals, records bit-level mismatch durations and links each case to its waveform. [Regression JSON](docs/demo/regression/regression.json) · [Dashboard source](docs/demo/regression/index.html) · [Verified 31-test regression CI](https://github.com/niketansorte2005-sketch/wavescope-verification-debugger/actions/runs/52975415056)
 
 ![Expected and actual synthetic digital traces with a one-nanosecond mismatch highlighted](docs/demo/fault/waveforms.svg)
 
