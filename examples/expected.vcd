@@ -1,0 +1,27 @@
+$date Synthetic example $end
+$timescale 1 ns $end
+$scope module tb $end
+$scope module dut $end
+$var wire 1 ! ready $end
+$var wire 1 " irq $end
+$var wire 4 # response [3:0] $end
+$upscope $end
+$upscope $end
+$enddefinitions $end
+#0
+$dumpvars
+0!
+0"
+b0000 #
+$end
+#90
+b0011 #
+#100
+1!
+#105
+1"
+#110
+b1010 #
+#115
+0"
+#120
