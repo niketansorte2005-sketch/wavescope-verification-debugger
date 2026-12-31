@@ -1,0 +1,177 @@
+{
+  "cases": [
+    {
+      "id": "baseline-fixed",
+      "report": "baseline-fixed/report.html",
+      "status": "pass",
+      "triage": {
+        "earliest_signals": [],
+        "first_divergence_fs": null,
+        "signal_details": []
+      }
+    },
+    {
+      "id": "ready-late",
+      "report": "ready-late/report.html",
+      "status": "fail",
+      "triage": {
+        "earliest_signals": [
+          "tb.dut.ready"
+        ],
+        "first_divergence_fs": 100000000,
+        "signal_details": [
+          {
+            "bit_mismatch_fs": {
+              "0": 1000000
+            },
+            "first_divergence_fs": 100000000,
+            "mismatch_fs": 1000000,
+            "reason_fs": {
+              "logic_mismatch": 1000000
+            },
+            "signal": "tb.dut.ready",
+            "status": "mismatch"
+          }
+        ]
+      }
+    },
+    {
+      "id": "irq-glitch",
+      "report": "irq-glitch/report.html",
+      "status": "fail",
+      "triage": {
+        "earliest_signals": [
+          "tb.dut.irq"
+        ],
+        "first_divergence_fs": 104000000,
+        "signal_details": [
+          {
+            "bit_mismatch_fs": {
+              "0": 500000
+            },
+            "first_divergence_fs": 104000000,
+            "mismatch_fs": 500000,
+            "reason_fs": {
+              "logic_mismatch": 500000
+            },
+            "signal": "tb.dut.irq",
+            "status": "mismatch"
+          }
+        ]
+      }
+    },
+    {
+      "id": "bus-unknown",
+      "report": "bus-unknown/report.html",
+      "status": "fail",
+      "triage": {
+        "earliest_signals": [
+          "tb.dut.response"
+        ],
+        "first_divergence_fs": 110000000,
+        "signal_details": [
+          {
+            "bit_mismatch_fs": {
+              "2": 2000000
+            },
+            "first_divergence_fs": 110000000,
+            "mismatch_fs": 2000000,
+            "reason_fs": {
+              "unknown_mismatch": 2000000
+            },
+            "signal": "tb.dut.response",
+            "status": "mismatch"
+          }
+        ]
+      }
+    },
+    {
+      "id": "ready-late-repeat",
+      "report": "ready-late-repeat/report.html",
+      "status": "fail",
+      "triage": {
+        "earliest_signals": [
+          "tb.dut.ready"
+        ],
+        "first_divergence_fs": 100000000,
+        "signal_details": [
+          {
+            "bit_mismatch_fs": {
+              "0": 2000000
+            },
+            "first_divergence_fs": 100000000,
+            "mismatch_fs": 2000000,
+            "reason_fs": {
+              "logic_mismatch": 2000000
+            },
+            "signal": "tb.dut.ready",
+            "status": "mismatch"
+          }
+        ]
+      }
+    },
+    {
+      "id": "bus-bit-error",
+      "report": "bus-bit-error/report.html",
+      "status": "fail",
+      "triage": {
+        "earliest_signals": [
+          "tb.dut.response"
+        ],
+        "first_divergence_fs": 110000000,
+        "signal_details": [
+          {
+            "bit_mismatch_fs": {
+              "2": 3000000
+            },
+            "first_divergence_fs": 110000000,
+            "mismatch_fs": 3000000,
+            "reason_fs": {
+              "logic_mismatch": 3000000
+            },
+            "signal": "tb.dut.response",
+            "status": "mismatch"
+          }
+        ]
+      }
+    }
+  ],
+  "counts": {
+    "error": 0,
+    "fail": 5,
+    "pass": 1
+  },
+  "policy": "Rank recurring symptoms by earliest-divergence count, failing-case count, then sum of mismatch durations. This is localization, not causal proof.",
+  "triage": [
+    {
+      "bits": {
+        "2": 5000000
+      },
+      "failing_cases": 2,
+      "first_cases": 2,
+      "mapping_errors": 0,
+      "signal": "tb.dut.response",
+      "total_mismatch_fs": 5000000
+    },
+    {
+      "bits": {
+        "0": 3000000
+      },
+      "failing_cases": 2,
+      "first_cases": 2,
+      "mapping_errors": 0,
+      "signal": "tb.dut.ready",
+      "total_mismatch_fs": 3000000
+    },
+    {
+      "bits": {
+        "0": 500000
+      },
+      "failing_cases": 1,
+      "first_cases": 1,
+      "mapping_errors": 0,
+      "signal": "tb.dut.irq",
+      "total_mismatch_fs": 500000
+    }
+  ]
+}

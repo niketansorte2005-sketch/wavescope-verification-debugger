@@ -1,0 +1,95 @@
+{
+  "actual_end_fs": 120000000,
+  "actual_tick_fs": 100000,
+  "expected_end_fs": 120000000,
+  "expected_tick_fs": 1000000,
+  "first_divergence_fs": null,
+  "mapping_errors": 0,
+  "result": "pass",
+  "signals": [
+    {
+      "actual": "run.core.irq_o",
+      "expected": "tb.dut.irq",
+      "first_divergence_fs": null,
+      "mismatch_fs": 0,
+      "segments": [
+        {
+          "actual": "0",
+          "end_fs": 105000000,
+          "expected": "0",
+          "reason": "match",
+          "start_fs": 90000000
+        },
+        {
+          "actual": "1",
+          "end_fs": 115000000,
+          "expected": "1",
+          "reason": "match",
+          "start_fs": 105000000
+        },
+        {
+          "actual": "0",
+          "end_fs": 120000000,
+          "expected": "0",
+          "reason": "match",
+          "start_fs": 115000000
+        }
+      ],
+      "status": "match",
+      "width": 1
+    },
+    {
+      "actual": "run.core.ready_o",
+      "expected": "tb.dut.ready",
+      "first_divergence_fs": null,
+      "mismatch_fs": 0,
+      "segments": [
+        {
+          "actual": "0",
+          "end_fs": 100000000,
+          "expected": "0",
+          "reason": "match",
+          "start_fs": 90000000
+        },
+        {
+          "actual": "1",
+          "end_fs": 120000000,
+          "expected": "1",
+          "reason": "match",
+          "start_fs": 100000000
+        }
+      ],
+      "status": "match",
+      "width": 1
+    },
+    {
+      "actual": "run.core.response_o",
+      "expected": "tb.dut.response",
+      "first_divergence_fs": null,
+      "mismatch_fs": 0,
+      "segments": [
+        {
+          "actual": "0011",
+          "end_fs": 110000000,
+          "expected": "0011",
+          "reason": "match",
+          "start_fs": 90000000
+        },
+        {
+          "actual": "1010",
+          "end_fs": 120000000,
+          "expected": "1010",
+          "reason": "match",
+          "start_fs": 110000000
+        }
+      ],
+      "status": "match",
+      "width": 4
+    }
+  ],
+  "uncompared_actual": [],
+  "window": {
+    "end_fs": 120000000,
+    "start_fs": 90000000
+  }
+}

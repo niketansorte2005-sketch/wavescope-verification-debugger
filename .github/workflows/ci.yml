@@ -22,6 +22,9 @@ jobs:
       - name: Reproducible fault and passing demonstration
         run: |
           python examples/run_demo.py output
+          code=0
+          python -m wavescope.regression examples/regression.json --output output/regression || code=$?
+          test "$code" = 1
           diff -ru docs/demo output
           echo '### WaveScope verification' >> "$GITHUB_STEP_SUMMARY"
-          echo 'Synthetic fault: ready diverges at 100 ns for 1 ns. Corrected trace: pass. All generated reports match committed demo.' >> "$GITHUB_STEP_SUMMARY"
+          echo 'Synthetic fault: ready diverges at 100 ns for 1 ns. Corrected trace: pass. Six-case regression: 1 pass, 5 intentional failures, 0 processing errors. All generated reports match committed demo.' >> "$GITHUB_STEP_SUMMARY"

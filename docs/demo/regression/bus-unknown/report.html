@@ -1,0 +1,57 @@
+<!doctype html><html lang="en"><meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1"><title>WaveScope comparison</title><style>body{margin:2rem auto;max-width:1150px;padding:0 1rem;font:16px/1.6 system-ui;color:#20333e;background:#f4f8fa}h1,h2{line-height:1.2}table{width:100%;border-collapse:collapse;background:white;overflow-wrap:anywhere}td,th{padding:.55rem;text-align:left;border:1px solid #cbd9df}th{background:#213b4a;color:white}.graph{overflow-x:auto}.graph svg{min-width:750px;width:100%;height:auto}.result{font-weight:bold;color:#855130}</style><h1>WaveScope comparison — FAIL</h1><p class="result">First value divergence: 110 ns. Mapping errors: 0.</p><p>Comparison uses normalized femtoseconds and a common half-open time window. X and Z are distinct; uninitialized values are X. No value is inferred for missing signals.</p><div class="graph"><svg xmlns="http://www.w3.org/2000/svg" width="1100" height="464" viewBox="0 0 1100 464" role="img" aria-label="Expected versus actual digital waveform comparison">
+<rect width="1100" height="464" rx="12" fill="#101e2b"/>
+<g font-family="Arial, sans-serif" fill="#e5eef3">
+<text x="24" y="34" font-size="20" font-weight="bold">WaveScope | FAIL</text>
+<text x="24" y="65" font-size="13" fill="#a9bdcb">Window: 90 ns – 120 ns (end excluded) | red = disagreement</text>
+<line x1="225.000" x2="225.000" y1="82" y2="419" stroke="#2c4657"/>
+<text x="225.000" y="444" fill="#a9bdcb" text-anchor="middle" font-size="12">90 ns</text>
+<line x1="392.000" x2="392.000" y1="82" y2="419" stroke="#2c4657"/>
+<text x="392.000" y="444" fill="#a9bdcb" text-anchor="middle" font-size="12">96 ns</text>
+<line x1="559.000" x2="559.000" y1="82" y2="419" stroke="#2c4657"/>
+<text x="559.000" y="444" fill="#a9bdcb" text-anchor="middle" font-size="12">102 ns</text>
+<line x1="726.000" x2="726.000" y1="82" y2="419" stroke="#2c4657"/>
+<text x="726.000" y="444" fill="#a9bdcb" text-anchor="middle" font-size="12">108 ns</text>
+<line x1="893.000" x2="893.000" y1="82" y2="419" stroke="#2c4657"/>
+<text x="893.000" y="444" fill="#a9bdcb" text-anchor="middle" font-size="12">114 ns</text>
+<line x1="1060.000" x2="1060.000" y1="82" y2="419" stroke="#2c4657"/>
+<text x="1060.000" y="444" fill="#a9bdcb" text-anchor="middle" font-size="12">120 ns</text>
+<text x="24" y="104" font-size="14" font-weight="bold">tb.dut.irq</text>
+<text x="24" y="124" font-size="12" fill="#83e6ca">Expected</text><text x="24" y="159" font-size="12" fill="#e5c081">Actual</text>
+<path d="M 225.000 130 H 642.500" stroke="#83e6ca" stroke-width="2.5" fill="none"><title>0</title></path>
+<line x1="642.500" x2="642.500" y1="130" y2="110" stroke="#83e6ca" stroke-width="2"/>
+<path d="M 642.500 110 H 920.833" stroke="#83e6ca" stroke-width="2.5" fill="none"><title>1</title></path>
+<line x1="920.833" x2="920.833" y1="110" y2="130" stroke="#83e6ca" stroke-width="2"/>
+<path d="M 920.833 130 H 1060.000" stroke="#83e6ca" stroke-width="2.5" fill="none"><title>0</title></path>
+<path d="M 225.000 165 H 642.500" stroke="#e5c081" stroke-width="2.5" fill="none"><title>0</title></path>
+<line x1="642.500" x2="642.500" y1="165" y2="145" stroke="#e5c081" stroke-width="2"/>
+<path d="M 642.500 145 H 920.833" stroke="#e5c081" stroke-width="2.5" fill="none"><title>1</title></path>
+<line x1="920.833" x2="920.833" y1="145" y2="165" stroke="#e5c081" stroke-width="2"/>
+<path d="M 920.833 165 H 1060.000" stroke="#e5c081" stroke-width="2.5" fill="none"><title>0</title></path>
+<line x1="24" x2="1060" y1="182" y2="182" stroke="#2c4657"/>
+<text x="24" y="209" font-size="14" font-weight="bold">tb.dut.ready</text>
+<text x="24" y="229" font-size="12" fill="#83e6ca">Expected</text><text x="24" y="264" font-size="12" fill="#e5c081">Actual</text>
+<path d="M 225.000 235 H 503.333" stroke="#83e6ca" stroke-width="2.5" fill="none"><title>0</title></path>
+<line x1="503.333" x2="503.333" y1="235" y2="215" stroke="#83e6ca" stroke-width="2"/>
+<path d="M 503.333 215 H 1060.000" stroke="#83e6ca" stroke-width="2.5" fill="none"><title>1</title></path>
+<path d="M 225.000 270 H 503.333" stroke="#e5c081" stroke-width="2.5" fill="none"><title>0</title></path>
+<line x1="503.333" x2="503.333" y1="270" y2="250" stroke="#e5c081" stroke-width="2"/>
+<path d="M 503.333 250 H 1060.000" stroke="#e5c081" stroke-width="2.5" fill="none"><title>1</title></path>
+<line x1="24" x2="1060" y1="287" y2="287" stroke="#2c4657"/>
+<text x="24" y="314" font-size="14" font-weight="bold">tb.dut.response</text>
+<text x="24" y="334" font-size="12" fill="#83e6ca">Expected</text><text x="24" y="369" font-size="12" fill="#e5c081">Actual</text>
+<rect x="781.667" y="301" width="55.667" height="85" fill="#9b3d4c" opacity=".45"><title>unknown_mismatch: 110 ns – 112 ns</title></rect>
+<rect x="225.000" y="319" width="556.667" height="22" rx="3" fill="none" stroke="#83e6ca"><title>0011</title></rect>
+<text x="503.333" y="334" text-anchor="middle" font-size="12" fill="#83e6ca">0011</text>
+<rect x="781.667" y="319" width="55.667" height="22" rx="3" fill="none" stroke="#83e6ca"><title>1010</title></rect>
+<text x="809.500" y="334" text-anchor="middle" font-size="12" fill="#83e6ca">1010</text>
+<rect x="837.333" y="319" width="222.667" height="22" rx="3" fill="none" stroke="#83e6ca"><title>1010</title></rect>
+<text x="948.667" y="334" text-anchor="middle" font-size="12" fill="#83e6ca">1010</text>
+<rect x="225.000" y="354" width="556.667" height="22" rx="3" fill="none" stroke="#e5c081"><title>0011</title></rect>
+<text x="503.333" y="369" text-anchor="middle" font-size="12" fill="#e5c081">0011</text>
+<rect x="781.667" y="354" width="55.667" height="22" rx="3" fill="none" stroke="#e5c081"><title>1x10</title></rect>
+<text x="809.500" y="369" text-anchor="middle" font-size="12" fill="#e5c081">1x10</text>
+<rect x="837.333" y="354" width="222.667" height="22" rx="3" fill="none" stroke="#e5c081"><title>1010</title></rect>
+<text x="948.667" y="369" text-anchor="middle" font-size="12" fill="#e5c081">1010</text>
+<line x1="24" x2="1060" y1="392" y2="392" stroke="#2c4657"/>
+</g></svg>
+</div><h2>Signal summary</h2><table><thead><tr><th>Expected</th><th>Actual</th><th>Status</th><th>First divergence</th><th>Total mismatch</th></tr></thead><tbody><tr><td>tb.dut.irq</td><td>run.core.irq_o</td><td>match</td><td>—</td><td>0 fs</td></tr><tr><td>tb.dut.ready</td><td>run.core.ready_o</td><td>match</td><td>—</td><td>0 fs</td></tr><tr><td>tb.dut.response</td><td>run.core.response_o</td><td>mismatch</td><td>110 ns</td><td>2 ns</td></tr></tbody></table><h2>Disagreement intervals</h2><table><thead><tr><th>Signal</th><th>Start</th><th>End (excluded)</th><th>Expected</th><th>Actual</th><th>Class</th></tr></thead><tbody><tr><td>tb.dut.response</td><td>110 ns</td><td>112 ns</td><td>1010</td><td>1x10</td><td>unknown_mismatch</td></tr></tbody></table><p>Uncompared actual signals: none. Expected horizon: 120 ns; actual horizon: 120 ns. Only the common selected window is compared.</p><p><a href="comparison.json">Machine-readable results</a> | <a href="waveforms.svg">SVG waveform</a></p></html>

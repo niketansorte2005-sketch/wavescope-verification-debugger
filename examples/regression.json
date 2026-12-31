@@ -1,0 +1,70 @@
+{
+  "cases": [
+    {
+      "id": "baseline-fixed",
+      "expected": "expected.vcd",
+      "actual": "actual-fixed.vcd",
+      "mapping": {
+        "tb.dut.ready": "run.core.ready_o",
+        "tb.dut.irq": "run.core.irq_o",
+        "tb.dut.response": "run.core.response_o"
+      },
+      "start": "90ns"
+    },
+    {
+      "id": "ready-late",
+      "expected": "expected.vcd",
+      "actual": "actual-fault.vcd",
+      "mapping": {
+        "tb.dut.ready": "run.core.ready_o",
+        "tb.dut.irq": "run.core.irq_o",
+        "tb.dut.response": "run.core.response_o"
+      },
+      "start": "90ns"
+    },
+    {
+      "id": "irq-glitch",
+      "expected": "expected.vcd",
+      "actual": "actual-irq-glitch.vcd",
+      "mapping": {
+        "tb.dut.ready": "run.core.ready_o",
+        "tb.dut.irq": "run.core.irq_o",
+        "tb.dut.response": "run.core.response_o"
+      },
+      "start": "90ns"
+    },
+    {
+      "id": "bus-unknown",
+      "expected": "expected.vcd",
+      "actual": "actual-bus-unknown.vcd",
+      "mapping": {
+        "tb.dut.ready": "run.core.ready_o",
+        "tb.dut.irq": "run.core.irq_o",
+        "tb.dut.response": "run.core.response_o"
+      },
+      "start": "90ns"
+    },
+    {
+      "id": "ready-late-repeat",
+      "expected": "expected.vcd",
+      "actual": "actual-ready-later.vcd",
+      "mapping": {
+        "tb.dut.ready": "run.core.ready_o",
+        "tb.dut.irq": "run.core.irq_o",
+        "tb.dut.response": "run.core.response_o"
+      },
+      "start": "90ns"
+    },
+    {
+      "id": "bus-bit-error",
+      "expected": "expected.vcd",
+      "actual": "actual-bus-bit.vcd",
+      "mapping": {
+        "tb.dut.ready": "run.core.ready_o",
+        "tb.dut.irq": "run.core.irq_o",
+        "tb.dut.response": "run.core.response_o"
+      },
+      "start": "90ns"
+    }
+  ]
+}
