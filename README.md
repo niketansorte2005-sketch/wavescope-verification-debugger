@@ -1,10 +1,12 @@
 # WaveScope — Digital Verification Debugger
 
+[![Tests](https://github.com/niketansorte2005-sketch/wavescope-verification-debugger/actions/workflows/ci.yml/badge.svg)](https://github.com/niketansorte2005-sketch/wavescope-verification-debugger/actions/workflows/ci.yml)
+
 WaveScope compares expected and observed digital signal waveforms to locate the first divergence, instead of requiring an engineer to scan a long trace by eye. It uses a bounded four-state VCD parser, exact time normalization, hierarchical signal mapping and an offline waveform-difference report.
 
 ![Expected and actual synthetic digital traces with a one-nanosecond mismatch highlighted](docs/demo/fault/waveforms.svg)
 
-**Synthetic demo:** expected `ready` changes at 100 ns; actual `ready_o` changes at 101 ns. The traces use different time resolutions (1 ns and 100 ps), so the tool converts both to exact femtoseconds before comparing. The red band marks the single 1 ns disagreement, not a real chip measurement. [Fault JSON](docs/demo/fault/comparison.json) · [Corrected trace](docs/demo/fixed/waveforms.svg) · [Report source](docs/demo/fault/report.html)
+**Synthetic demo:** expected `ready` changes at 100 ns; actual `ready_o` changes at 101 ns. The traces use different time resolutions (1 ns and 100 ps), so the tool converts both to exact femtoseconds before comparing. The red band marks the single 1 ns disagreement, not a real chip measurement. [Fault JSON](docs/demo/fault/comparison.json) · [Corrected trace](docs/demo/fixed/waveforms.svg) · [Report source](docs/demo/fault/report.html) · [Passed CI run](https://github.com/niketansorte2005-sketch/wavescope-verification-debugger/actions/runs/52974117888)
 
 ## What it does
 
